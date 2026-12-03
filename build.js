@@ -1,5 +1,3 @@
-// Build step (runs on Vercel): renders views/index.html -> public/index.html
-// with versioned asset URLs (content hash), import map and the inlined SVG map.
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
